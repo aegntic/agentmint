@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover-16x9.jpg" alt="agentmint — One Click A2A payment infrastructure for AI agents" width="100%" />
+</p>
+
 # AgentMint
 
 > One-click A2A payment infrastructure for AI agents
